@@ -196,7 +196,7 @@
 <div class="wrap">
   <div class="topbar">
     <div class="tb-left"><h1>New Onboarding Flow — Launch Monitor</h1></div>
-    <span class="live" id="lastUpdated"><span class="dot"></span>Last updated <b>25 Dec 2026</b> · 02:21 CET</span>
+    <span class="live" id="lastUpdated"><span class="dot"></span>Last updated <b>25 Dec 2026</b> · 08:00 CET</span>
   </div>
 
   <div class="tabs" role="tablist">
@@ -604,18 +604,18 @@
   // ===== Email campaigns tab =====
   // Ordered by the user journey (not by volume). 12 live NCF automations.
   var EMAIL=[
-    {id:83,n:"Welcome (eligible)",d:"Account-created confirmation (subject: \"¡Cuenta creada!\") — welcomes the eligible user and shows their eligibility results.",sent:272,dl:271,o:106,c:33,cv:7,u:7},
-    {id:80,n:"Not Eligible (nurture)",d:"Sends results to non-eligible leads, then a nurture sequence.",sent:150,dl:150,o:104,c:11,cv:0,u:3},
-    {id:87,n:"Profile Completion Recovery",d:"Nudges users who verified their email but didn't finish the profile.",sent:121,dl:118,o:36,c:7,cv:1,u:4},
-    {id:73,n:"Appointment & Medical Form",d:"Confirms the booked consult + reschedule link, and chases the medical form.",sent:811,dl:788,o:450,c:67,cv:123,u:0},
-    {id:81,n:"Post Medical Form Confirmation",d:"Confirms the pre-call / medical form was received before the call.",sent:97,dl:97,o:58,c:5,cv:0,u:0},
-    {id:86,n:"Booking Recovery",d:"Recovers users who qualified but haven't booked a consult.",sent:859,dl:839,o:251,c:15,cv:3,u:6},
+    {id:83,n:"Welcome (eligible)",d:"Account-created confirmation (subject: \"¡Cuenta creada!\") — welcomes the eligible user and shows their eligibility results.",sent:262,dl:262,o:102,c:33,cv:7,u:6},
+    {id:80,n:"Not Eligible (nurture)",d:"Sends results to non-eligible leads, then a nurture sequence.",sent:144,dl:144,o:98,c:10,cv:0,u:3},
+    {id:87,n:"Profile Completion Recovery",d:"Nudges users who verified their email but didn't finish the profile.",sent:111,dl:108,o:34,c:7,cv:1,u:4},
+    {id:73,n:"Appointment & Medical Form",d:"Confirms the booked consult + reschedule link, and chases the medical form.",sent:802,dl:779,o:444,c:66,cv:121,u:0},
+    {id:81,n:"Post Medical Form Confirmation",d:"Confirms the pre-call / medical form was received before the call.",sent:95,dl:95,o:56,c:5,cv:0,u:0},
+    {id:86,n:"Booking Recovery",d:"Recovers users who qualified but haven't booked a consult.",sent:844,dl:824,o:247,c:14,cv:3,u:5},
     {id:79,n:"No-show",d:"Follows up when a user misses their doctor video-call.",sent:172,dl:159,o:66,c:7,cv:25,u:1},
-    {id:74,n:"Reschedule / Cancellation",d:"Sends a reschedule link after a consult is canceled.",sent:234,dl:222,o:101,c:4,cv:16,u:0},
+    {id:74,n:"Reschedule / Cancellation",d:"Sends a reschedule link after a consult is canceled.",sent:227,dl:215,o:98,c:4,cv:16,u:0},
     {id:103,n:"Reschedule Meeting Confirmation",d:"Confirms the new time + join link after a reschedule (B2C, email only).",sent:57,dl:56,o:31,c:3,cv:26,u:1},
     {id:85,n:"Payment Recovery",d:"Recovers failed trial / subscription payments.",sent:0,dl:0,o:0,c:0,cv:0,u:0},
     {id:75,n:"App Onboarding",d:"After an eligible consult: invites to download the app + install reminders (day 1–20, email/SMS). Draft — trigger events not wired yet, so 0 so far.",sent:2,dl:2,o:2,c:1,cv:1,u:0},
-    {id:82,n:"Trial Pre-Renewal Reminder",d:"Reminds trial users before the trial converts to paid (~day 27).",sent:23,dl:21,o:9,c:0,cv:1,u:0}];
+    {id:82,n:"Trial Pre-Renewal Reminder",d:"Reminds trial users before the trial converts to paid (~day 27).",sent:22,dl:20,o:8,c:0,cv:1,u:0}];
   function renderEmail(){
     var T={sent:0,dl:0,o:0,c:0,cv:0,u:0}; EMAIL.forEach(function(e){for(var k in T)T[k]+=e[k];});
     var oR=T.dl?(T.o/T.dl*100):0, cR=T.dl?(T.c/T.dl*100):0;
